@@ -59,7 +59,7 @@ cd frontend
 docker compose up -d --build
 ```
 
-Приложение будет доступно по адресу из `ports` в `docker-compose.yml` (по умолчанию `http://10.76.52.150:3000`).
+Приложение будет доступно по адресу из `ports` в `docker-compose.yml` (по умолчанию `http://10.76.52.150` на порту 80 — без указания порта в URL).
 
 ### Вариант 2: Только Docker
 
@@ -68,19 +68,20 @@ cd frontend
 docker build -t switchmap-frontend .
 docker run -d \
   --name switchmap \
-  -p 3000:3000 \
+  -p 80:3000 \
   -e DATABASE_URL="postgresql://saroot:PASSWORD@host.docker.internal/switchmap?schema=switchmap" \
   --add-host=host.docker.internal:host-gateway \
   switchmap-frontend
 ```
 
-### Вариант 3: Сборка без Docker (на машине)
+### Вариант 3: Сборка без Docker (на машине, например Debian)
 
 ```bash
 cd frontend
 cp .env.example .env
 # Отредактируйте .env
 npm ci
+# postinstall выполнит prisma generate автоматически; при ошибках — вручную:
 npx prisma generate
 npm run build
 npm run start
@@ -88,7 +89,7 @@ npm run start
 
 ## Проверка
 
-- Откройте в браузере: `http://<IP>:3000`
+- Откройте в браузере: `http://<IP>` (порт 80) или `http://<IP>:3000` (если используете порт 3000)
 - Вход: `/login`
 - Dashboard: `/dashboard`
 
@@ -109,6 +110,7 @@ docker compose up -d --build
 
 | Проблема | Решение |
 |----------|---------|
+| `Cannot find module '.prisma/client/default'` | Выполните `npx prisma generate` после `npm install`. Или `rm -rf node_modules && npm install` (postinstall запустит prisma generate). |
 | Ошибка подключения к БД | Проверьте `DATABASE_URL`, доступность хоста БД, firewall |
 | `host.docker.internal` не работает | Добавьте `extra_hosts: - "host.docker.internal:host-gateway"` |
-| Порт 3000 занят | Измените маппинг в `ports`, например `"8080:3000"` |
+| Порт 80 занят | Измените маппинг в `ports`, например `"8080:3000"` |
