@@ -1,3 +1,0 @@
-{
-  "/(dashboard)/dashboard/vlans/[id]/page": "app/(dashboard)/dashboard/vlans/[id]/page.js"
-}

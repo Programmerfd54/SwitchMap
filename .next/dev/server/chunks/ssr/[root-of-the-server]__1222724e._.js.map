@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///Users/daniel/Desktop/all_folders/Important%20work%28t%29/switchmap/frontend/app/page.tsx"],"sourcesContent":["import { redirect } from \"next/navigation\";\n\nexport default function HomePage() {\n  // Редирект на страницу логина\n  redirect(\"/login\");\n}"],"names":[],"mappings":";;;;AAAA;AAAA;;AAEe,SAAS;IACtB,8BAA8B;IAC9B,IAAA,iMAAQ,EAAC;AACX"}}]
-}
