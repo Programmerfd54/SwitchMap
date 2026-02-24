@@ -4,7 +4,8 @@ FROM node:20-alpine AS base
 FROM base AS deps
 WORKDIR /app
 COPY package.json package-lock.json* ./
-RUN npm ci
+# --ignore-scripts: postinstall (prisma generate) требует prisma/schema.prisma, который копируется позже
+RUN npm ci --ignore-scripts
 
 # Сборка
 FROM base AS builder
