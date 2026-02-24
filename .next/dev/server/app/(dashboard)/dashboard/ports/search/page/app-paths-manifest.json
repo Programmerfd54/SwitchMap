@@ -1,0 +1,3 @@
+{
+  "/(dashboard)/dashboard/ports/search/page": "app/(dashboard)/dashboard/ports/search/page.js"
+}

@@ -1,0 +1,17 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - NODE_ENV=production
+    ports:
+      # Доступ: http://10.76.52.150:3000 (замените на IP хоста или 0.0.0.0:3000:3000 для всех интерфейсов)
+      - "10.76.52.150:3000:3000"
+    # Если БД на той же машине (не в контейнере), укажите extra_hosts или network_mode.
+    # Пример для доступа к БД на хосте:
+    # extra_hosts:
+    #   - "host.docker.internal:host-gateway"
+    # и в .env: DATABASE_URL=postgresql://saroot:PASSWORD@host.docker.internal/switchmap?schema=switchmap

@@ -1,0 +1,14 @@
+{
+  "/(dashboard)/dashboard/devices/[id]/page": "app/(dashboard)/dashboard/devices/[id]/page.js",
+  "/(dashboard)/dashboard/devices/page": "app/(dashboard)/dashboard/devices/page.js",
+  "/(dashboard)/dashboard/interfaces/page": "app/(dashboard)/dashboard/interfaces/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js",
+  "/(dashboard)/dashboard/ports/search/page": "app/(dashboard)/dashboard/ports/search/page.js",
+  "/(dashboard)/dashboard/vlans/page": "app/(dashboard)/dashboard/vlans/page.js",
+  "/api/devices/[id]/route": "app/api/devices/[id]/route.js",
+  "/api/devices/route": "app/api/devices/route.js",
+  "/api/events/route": "app/api/events/route.js",
+  "/api/interfaces/route": "app/api/interfaces/route.js",
+  "/api/ports/search/route": "app/api/ports/search/route.js",
+  "/api/vlans/route": "app/api/vlans/route.js"
+}

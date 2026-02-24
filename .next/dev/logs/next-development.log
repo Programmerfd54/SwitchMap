@@ -1,0 +1,109 @@
+[00:00:01.402] Server  LOG     ✓ Ready in 839ms
+[00:00:02.658] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:01:52.591] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151\n\n  131 if (num !== null) orConditions.push({\n  132     numberVlan: num\n  133 });\n→ 134 const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:01:52.766] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151
+
+  131 if (num !== null) orConditions.push({
+  132     numberVlan: num
+  133 });
+→ 134 const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:01:53.127] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151\n\n  131 if (num !== null) orConditions.push({\n  132     numberVlan: num\n  133 });\n→ 134 const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:01:53.177] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151
+
+  131 if (num !== null) orConditions.push({
+  132     numberVlan: num
+  133 });
+→ 134 const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:01:55.400] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151\n\n  131 if (num !== null) orConditions.push({\n  132     numberVlan: num\n  133 });\n→ 134 const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:01:55.454] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151
+
+  131 if (num !== null) orConditions.push({
+  132     numberVlan: num
+  133 });
+→ 134 const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:01:56.260] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151\n\n  131 if (num !== null) orConditions.push({\n  132     numberVlan: num\n  133 });\n→ 134 const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:01:56.309] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:134:151
+
+  131 if (num !== null) orConditions.push({
+  132     numberVlan: num
+  133 });
+→ 134 const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:02:55.950] Server  LOG     ✓ Compiled in 52ms
+[00:03:00.599] Server  LOG     ✓ Compiled in 42ms
+[00:03:00.612] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151\n\n  119 [__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;\n  120 ;\n  121 async function fetchAllVlans(limit = 200) {\n→ 122     const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:03:00.752] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151
+
+  119 [{imported module ./lib/prisma.ts}] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+  120 ;
+  121 async function fetchAllVlans(limit = 200) {
+→ 122     const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:03:01.717] Server  LOG     ✓ Compiled in 54ms
+[00:03:01.723] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151\n\n  119 [__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;\n  120 ;\n  121 async function fetchAllVlans(limit = 200) {\n→ 122     const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:03:01.803] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151
+
+  119 [{imported module ./lib/prisma.ts}] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+  120 ;
+  121 async function fetchAllVlans(limit = 200) {
+→ 122     const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:03:06.747] Server  LOG     ✓ Compiled in 39ms
+[00:03:07.586] Server  LOG     ✓ Compiled in 28ms
+[00:03:12.711] Server  LOG     ✓ Compiled in 416ms
+[00:03:12.792] Server  LOG     ✓ Compiled in 0ms
+[00:03:13.055] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:13.175] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151\n\n  119 [__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;\n  120 ;\n  121 async function fetchAllVlans(limit = 200) {\n→ 122     const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:03:13.254] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151
+
+  119 [{imported module ./lib/prisma.ts}] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+  120 ;
+  121 async function fetchAllVlans(limit = 200) {
+→ 122     const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:03:16.877] Server  LOG     ✓ Compiled in 46ms
+[00:03:24.264] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:28.471] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:36.845] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:04:02.565] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151\n\n  119 [__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;\n  120 ;\n  121 async function fetchAllVlans(limit = 200) {\n→ 122     const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:04:02.627] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151
+
+  119 [{imported module ./lib/prisma.ts}] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+  120 ;
+  121 async function fetchAllVlans(limit = 200) {
+→ 122     const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:04:02.639] Server  LOG     prisma:error "\nInvalid `__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany()` invocation in\n/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151\n\n  119 [__TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;\n  120 ;\n  121 async function fetchAllVlans(limit = 200) {\n→ 122     const rows = await __TURBOPACK__imported__module__$5b$project$5d2f$lib$2f$prisma$2e$ts__$5b$app$2d$route$5d$__$28$ecmascript$29$__[\"prisma\"].vlan.findMany(\nThe table `switchmap.vlan` does not exist in the current database."
+[00:04:02.696] Server  ERROR   ⨯ PrismaClientKnownRequestError: 
+Invalid `{imported module ./lib/prisma.ts}["prisma"].vlan.findMany()` invocation in
+/Users/daniel/Desktop/all_folders/Important work(t)/switchmap/frontend/.next/dev/server/chunks/[root-of-the-server]__90e06439._.js:122:151
+
+  119 [{imported module ./lib/prisma.ts}] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+  120 ;
+  121 async function fetchAllVlans(limit = 200) {
+→ 122     const rows = await {imported module ./lib/prisma.ts}["prisma"].vlan.findMany(
+The table `switchmap.vlan` does not exist in the current database.
+[00:04:43.253] Server  LOG     ✓ Compiled in 39ms
+[00:05:31.931] Server  LOG     ✓ Compiled in 32ms
+[00:05:33.686] Server  LOG     ✓ Compiled in 121ms
+[00:05:35.505] Server  LOG     ✓ Compiled in 32ms
+[00:05:51.122] Server  LOG     ✓ Compiled in 39ms
