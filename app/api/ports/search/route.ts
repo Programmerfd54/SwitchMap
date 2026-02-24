@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { Prisma } from "@prisma/client";
+import { sql } from "@prisma/client-runtime-utils";
 import { prisma } from "@/lib/prisma";
 
 export const runtime = "nodejs";
@@ -83,7 +83,7 @@ export async function GET(request: NextRequest) {
   if (isIpLike) {
     const ipPattern = `${q}%`;
 
-    rows = await prisma.$queryRaw<RawPortRow[]>(Prisma.sql`
+    rows = await prisma.$queryRaw<RawPortRow[]>(sql`
       SELECT
         d.id AS device_id,
         d.name AS device_name,
@@ -126,7 +126,7 @@ export async function GET(request: NextRequest) {
       return NextResponse.json([]);
     }
 
-    rows = await prisma.$queryRaw<RawPortRow[]>(Prisma.sql`
+    rows = await prisma.$queryRaw<RawPortRow[]>(sql`
       SELECT
         d.id AS device_id,
         d.name AS device_name,
@@ -165,7 +165,7 @@ export async function GET(request: NextRequest) {
   } else {
     const pattern = `%${q}%`;
 
-    const dnsRows = await prisma.$queryRaw<RawPortRow[]>(Prisma.sql`
+    const dnsRows = await prisma.$queryRaw<RawPortRow[]>(sql`
       SELECT DISTINCT ON (d.id, il.index_interface)
         d.id AS device_id,
         d.name AS device_name,
@@ -204,7 +204,7 @@ export async function GET(request: NextRequest) {
       LIMIT ${limit}
     `);
 
-    const descRows = await prisma.$queryRaw<RawPortRow[]>(Prisma.sql`
+    const descRows = await prisma.$queryRaw<RawPortRow[]>(sql`
       SELECT DISTINCT ON (d.id, il.index_interface)
         d.id AS device_id,
         d.name AS device_name,

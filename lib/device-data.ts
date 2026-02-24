@@ -1,4 +1,4 @@
-import { Prisma } from "@prisma/client";
+import { sql } from "@prisma/client-runtime-utils";
 import { prisma } from "@/lib/prisma";
 
 export type DeviceResponse = {
@@ -99,7 +99,7 @@ const formatDevice = (
 const getPortCounts = async () => {
   const totalRows = await prisma.$queryRaw<
     { link_device_id: bigint; total: bigint }[]
-  >(Prisma.sql`
+  >(sql`
     SELECT link_device_id, COUNT(*)::bigint AS total
     FROM switchmap.interface_list
     GROUP BY link_device_id
@@ -107,7 +107,7 @@ const getPortCounts = async () => {
 
   const activeRows = await prisma.$queryRaw<
     { link_device_id: bigint; active: bigint }[]
-  >(Prisma.sql`
+  >(sql`
     SELECT link_device_id, COUNT(DISTINCT "interface-index")::bigint AS active
     FROM switchmap.link_mac_int
     GROUP BY link_device_id
